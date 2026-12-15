@@ -94,6 +94,8 @@ p { margin: 0 0 14px; }
 .split-list { margin-top: 20px; border-top: 1px solid var(--border); padding-top: 12px; }
 .split-list div { display: flex; justify-content: space-between; padding: 8px 0; color: var(--text-2); }
 .split-list b { color: var(--text); }
+.partner { margin: 0; background: #F4F4F4; border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+.partner img { display: block; width: 100%; height: auto; }
 
 details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; }
 summary { cursor: pointer; font-weight: 700; font-size: 18px; }
